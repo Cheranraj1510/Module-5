@@ -21,9 +21,12 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+
+<img width="596" height="315" alt="Screenshot 2026-12-10 111100" src="https://github.com/user-attachments/assets/e95332ee-f6fa-4bc5-986b-c3346804f00a" />
 
 ## 🧪 Output
 
-## Result
+<img width="497" height="132" alt="Screenshot 2026-12-10 111106" src="https://github.com/user-attachments/assets/209b4ab3-8537-4d92-a06c-d85b815a6996" />
 
+## Result
+Thus, the Python program to demonstrate a destructor using the Demo class was written and executed successfully, and the output was verified.
