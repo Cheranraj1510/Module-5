@@ -31,6 +31,13 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+
+<img width="973" height="732" alt="Screenshot 2026-12-10 111225" src="https://github.com/user-attachments/assets/6392ddd1-0571-45e7-b840-8aa3d9ea2d6c" />
+
 ## Sample Output
+
+<img width="525" height="318" alt="Screenshot 2026-12-10 111235" src="https://github.com/user-attachments/assets/3f100cd2-ecfa-4a15-9549-8fb669b103b0" />
+
+## Result
+Thus, the Python program to input and display employee and patient details using hierarchical inheritance was written and executed successfully, and the output was verified.
 
